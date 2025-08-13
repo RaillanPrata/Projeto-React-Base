@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import './App.css'
-import './components/Paragrafo'
-import Paragrafo from './components/Paragrafo'
-import Button from './components/button/Button'
+import './components/styledText'
+import Paragrafo from './components/styledText'
+import Button from './components/button/alertButton'
 
 function App() {
 
